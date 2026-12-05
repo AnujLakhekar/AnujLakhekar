@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/amsterdam-canal-bikes.gif" alt="Amsterdam Canal Bicycles, animated ASCII art" width="720">
+  <img src="./amsterdam-canal-bikes-dark.gif" alt="Amsterdam Canal Bicycles, animated ASCII art" width="720">
 </p>
 
 <h1 align="center">AnujLakhekar</h1>
